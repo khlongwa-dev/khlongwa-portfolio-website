@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Syne:wght@700;800&display=swap');
+
+:root {
+  --bg:          #080b08;
+  --surface:     #0e120e;
+  --surface-alt: #0b0e0b;
+  --border:      #1e261e;
+  --fg:          #e8ede8;
+  --fg-muted:    #9aaa9a;
+  --muted:       #4a5a4a;
+  --green:       #00ff50;
+  --amber:       #f5a623;
+  --mono:        'JetBrains Mono', monospace;
+  --display:     'Syne', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html  { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; transform: scaleY(1);   }
+  50%       { opacity: 1;   transform: scaleY(1.1); }
+}
+
+/* hide desktop nav on small screens */
+@media (max-width: 640px) {
+  .desktop-nav { display: none !important; }
+  .hamburger   { display: block !important; }
+}
+
+::-webkit-scrollbar       { width: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--green); }
+
+::selection { background: rgba(0,255,80,0.25); }
