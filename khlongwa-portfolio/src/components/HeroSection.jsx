@@ -97,7 +97,7 @@ export default function HeroSection() {
             >
               View Projects
             </a>
-            <a href={PERSONAL.github} target="_blank" rel="noopener noreferrer" style={{
+            <a href=`https://github.com/${PERSONAL.github}` target="_blank" rel="noopener noreferrer" style={{
               display: "inline-block", padding: "0.7rem 1.6rem",
               border: "1px solid var(--border)", color: "var(--fg-muted)", fontFamily: "var(--mono)",
               fontSize: "0.82rem", letterSpacing: 2, textTransform: "uppercase",
